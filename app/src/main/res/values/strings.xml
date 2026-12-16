@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">航图阅读器</string>
+    <string name="btn_settings">⚙ 设置</string>
+    <string name="search_label">ICAO 检索：</string>
+    <string name="btn_search">🔍 搜索</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_path_label">航图根文件夹:</string>
+    <string name="settings_browse">浏览...</string>
+    <string name="settings_theme_label">界面主题:</string>
+    <string name="settings_theme_light">☀️ 明亮模式</string>
+    <string name="settings_theme_dark">🌙 暗黑模式</string>
+    <string name="settings_cancel">取消</string>
+    <string name="settings_save">保存并应用</string>
+    <string name="empty_hint">尚未选择航图文件夹\n请点击「⚙ 设置」选择</string>
+    <string name="search_not_found">未找到包含 \'%1$s\' 的内容。\n请确认您输入的关键词是否正确。</string>
+    <string name="search_not_found_title">搜索提示</string>
+    <string name="loading">正在加载目录…</string>
+    <string name="viewer_loading">正在加载航图…</string>
+    <string name="folder_picker_title">选择航图根文件夹</string>
+    <string name="pdf_open_failed">无法打开该 PDF 文件</string>
+    <string name="tree_build_failed">目录读取失败，请重新选择文件夹</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme -->
+    <color name="light_window_bg">#F3F4F6</color>
+    <color name="light_panel_bg">#FFFFFF</color>
+    <color name="light_left_bg">#FFFFFF</color>
+    <color name="light_border">#E5E7EB</color>
+    <color name="light_text">#333333</color>
+    <color name="light_input_bg">#FFFFFF</color>
+
+    <!-- Dark theme -->
+    <color name="dark_window_bg">#1E1E1E</color>
+    <color name="dark_panel_bg">#252526</color>
+    <color name="dark_left_bg">#181818</color>
+    <color name="dark_border">#3E3E42</color>
+    <color name="dark_text">#FFFFFF</color>
+    <color name="dark_input_bg">#2D2D30</color>
+
+    <!-- Accent buttons -->
+    <color name="btn_settings_bg">#555555</color>
+    <color name="btn_search_bg">#4CAF50</color>
+    <color name="btn_save_bg">#0078D7</color>
+
+    <color name="selected_item_bg_light">#D6EBFF</color>
+    <color name="selected_item_bg_dark">#264F78</color>
+</resources>
