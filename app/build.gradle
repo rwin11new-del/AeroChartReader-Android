@@ -2,6 +2,14 @@ plugins {
     id 'com.android.application'
 }
 
+// release 签名：读取项目根目录 keystore.properties（不入库）；文件不存在时退化为未签名构建
+def keystorePropsFile = rootProject.file("keystore.properties")
+def keystoreProps = null
+if (keystorePropsFile.exists()) {
+    keystoreProps = new Properties()
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+
 android {
     namespace 'com.rwin.aerochartreader'
     compileSdk 34
@@ -14,10 +22,24 @@ android {
         versionName "1.0"
     }
 
+    if (keystoreProps != null) {
+        signingConfigs {
+            release {
+                storeFile file(keystoreProps.storeFile)
+                storePassword keystoreProps.storePassword
+                keyAlias keystoreProps.keyAlias
+                keyPassword keystoreProps.keyPassword
+            }
+        }
+    }
+
     buildTypes {
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (keystoreProps != null) {
+                signingConfig signingConfigs.release
+            }
         }
     }
 
